@@ -1,0 +1,20 @@
+{
+  "name": "@superinstance/substrate-contest",
+  "version": "0.1.0",
+  "description": "CONTEST opcode (R10): create a counter-observation that disputes another.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "contest",
+    "observation",
+    "substrate",
+    "jev-quilt",
+    "doctrine",
+    "dispute"
+  ],
+  "author": "SuperInstance",
+  "license": "MIT",
+  "dependencies": {
+    "@superinstance/observation-primitive": "file:../observation-primitive"
+  }
+}
